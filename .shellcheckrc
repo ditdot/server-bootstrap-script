@@ -1,0 +1,20 @@
+# .shellcheckrc - ShellCheck configuration file
+
+# Disable specific checks that are often too pedantic or context-dependent
+disable=SC1090  # Can't follow non-constant source
+disable=SC1091  # Not following sourced files
+disable=SC2034  # Variable appears unused (often false positives)
+disable=SC2059  # Don't use variables in printf format string
+disable=SC2086  # Double quote to prevent globbing (sometimes intentional)
+disable=SC2155  # Declare and assign separately to avoid masking return values
+
+# Enable optional checks for better code quality
+enable=add-default-case            # Suggest adding default case in case statements
+enable=avoid-nullary-conditions    # Avoid nullary conditions
+enable=check-unassigned-uppercase  # Check for unassigned uppercase variables
+enable=deprecate-which             # Suggest 'command -v' instead of 'which'
+enable=quote-safe-variables        # Quote variables that are safe to quote
+enable=require-variable-braces     # Require braces around variable names
+
+# Set shell dialect
+shell=bash
